@@ -1,0 +1,7 @@
+{
+  "name": "SocialSnap AI",
+  "description": "An AI-powered social media assistant that generates engaging descriptions and hashtags for Instagram and Facebook posts based on image analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
